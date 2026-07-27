@@ -12,7 +12,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-	  <title> Edenthought </title>
+	  <title> ZenStore </title>
 
 
 
@@ -49,9 +49,9 @@
     <nav class="navbar navbar-expand-lg bg-primary justify-content-center">
 
 
-        <a class="navbar-brand main-heading text-white" href="{% url 'store' %}"> 
+        <a class="navbar-brand main-heading text-white" href="{% url 'index' %}"> 
                 
-        &nbsp; &nbsp; Edenthought 
+        &nbsp; &nbsp; ZenStore 
         
         </a>
 
@@ -87,11 +87,16 @@
 
                         <li>
                             
-                            <a class="dropdown-item" href="{% url 'store' %}"> All </a>
+                            <a class="dropdown-item" href="{% url 'index' %}"> All </a>
                         
                         </li>
+
+                        {% for category in categories %}
+
+                            <a class="dropdown-item" href=""> {{ category.name | capfirst }} </a>
+
+                        {% endfor %}
                     
-        
                     
                     </ul>
 

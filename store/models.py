@@ -15,7 +15,7 @@ class Category(models.Model):
 
 class Products(models.Model):
 
-    #category = models.ForeignKey(Category, related_name='products', on_delete=models.CASCADE)
+    category = models.ForeignKey(Category, related_name='products', on_delete=models.CASCADE, null=True)
 
     title = models.CharField(max_length=255, db_index=True)
 
