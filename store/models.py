@@ -1,4 +1,5 @@
 from django.db import models
+from django.urls import reverse
 
 class Category(models.Model):
 
@@ -12,6 +13,10 @@ class Category(models.Model):
 
     def __str__(self):
         return self.name
+
+    def get_absolute_url(self):
+
+        return reverse('category_detail', args=[self.slug])
 
 class Products(models.Model):
 
@@ -45,3 +50,9 @@ class Products(models.Model):
     def __str__(self):
 
         return self.title
+
+
+
+    def get_absolute_url(self):
+
+        return reverse('product_detail', args=[self.slug])

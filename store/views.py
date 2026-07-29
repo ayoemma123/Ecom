@@ -20,6 +20,12 @@ def categories(request):
 
     return all_categories
 
+def category_detail(request, category_slug=None):
+    category = get_object_or_404(Category, slug=category_slug)
+    products = Products.objects.filter(category=category)
+    context = {'category': category, 'products': products}
+    return render(request, 'store/category_detail.html', context)
+
 
 def product_detail(request, slug):
     product = get_object_or_404(Products, slug=slug)
