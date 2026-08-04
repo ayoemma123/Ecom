@@ -11,6 +11,19 @@
 
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
+        <!-- Standard favicon for modern browsers -->
+        <link rel="icon" type="image/png" sizes="32x32" href="{% static 'media/images/favicon_iofavicon-32x32.png' %}">
+        <link rel="icon" type="image/png" sizes="16x16" href="{% static 'media/images/favicon_io/favicon-16x16.png' %}">
+
+        <!-- Apple Touch Icon for iOS devices -->
+        <link rel="apple-touch-icon" sizes="180x180" href="{% static 'media/images/favicon_i/oapple-touch-icon.png' %}">
+
+        <!-- Android / PWA Manifest (references 192x192 and 512x512 icons) -->
+        <link rel="manifest" href="{% static 'media/images/favicon_io/site.webmanifest' %}">
+
+        <!-- Legacy fallback for older browsers (place in root directory) -->
+        <link rel="shortcut icon" href="{% static 'media/images/favicon_io/favicon.ico' %}">   
+
 
 	  <title> ZenStore </title>
 
@@ -131,12 +144,9 @@
 
                 <li class="nav-item">
 
-                    <a type="button" role="button" href="/" class="btn btn-outline-secondary"> 
-                    
+                    <a type="button" role="button" href="{% url 'cart-summary' %}" class="btn btn-outline-secondary">
 
-
-                        <i class="fa fa-shopping-cart" aria-hidden="true"> </i>
-
+                    <i class="fa fa-shopping-cart text-white" aria-hidden="true"></i>
 
                     </a>
 
