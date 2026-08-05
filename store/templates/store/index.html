@@ -3,43 +3,41 @@
 
 {% load static %}
 
+<head>
+  <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+
 
 {% block content %}
 
 
     <!-- Introduction section -->
   
-    <section class="py-4 text-center container">
+      <section class="hero py-4 text-center">
 
-        <div class="row py-lg-5">
-        
-            <div class="col-lg-6 col-md-8 mx-auto">
-                
+          <div class="container">
 
-                <h4> ZenStore...Simplicity at it's finest. </h4>
+              <div class="row py-lg-5">
 
+                  <div class="col-lg-6 col-md-8 mx-auto">
 
-                <br>
-                
+                      <h1 class="text-white">ZenStore... Simplicity at its finest.</h1>
 
-                <p class="lead text-muted">
+                      <p class="lead text-white">
+                          Browse our extensive collection.
+                      </p>
 
-                Browse our extensive collection.
+                      <a href="#" class="btn btn-primary">
+                          Create an account
+                      </a>
 
-                </p>
+                  </div>
 
+              </div>
 
-                <br>
-        
-                <a href="#" class="btn btn-primary my-2"> Create an account </a>
-                
-                
-            </div>
-        
-        </div>
+          </div>
 
-    
-    </section>
+      </section>
        <!-- All products section -->
       
     <div class="album py-5 bg-light">

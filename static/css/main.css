@@ -1,0 +1,27 @@
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url("/static/media/images/imagea.png");
+    background-size: cover;
+    background-position: center;
+
+    animation: slideshow 18s infinite;
+}
+
+@keyframes slideshow {
+
+    0%,30%{
+        background-image:url("/static/media/images/imagea.png");
+    }
+
+    35%,65%{
+        background-image:url("/static/media/images/banner2.jpg");
+    }
+
+    70%,100%{
+        background-image:url("/static/media/images/b1.jpg");
+    }
+}
