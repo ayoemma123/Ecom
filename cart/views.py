@@ -23,7 +23,11 @@ def cart_add(request):
 
         product = get_object_or_404(Products, id=product_id)
 
-        cart.add(product=product, product_qty=product_qty)       
+        cart.add(product=product, product_qty=product_qty)   
+
+        response = JsonResponse({'the product title': product.title, 'qty': product_qty})  
+
+        return response  
 
 def cart_delete(request):
     pass
