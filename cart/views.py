@@ -21,7 +21,9 @@ def cart_add(request):
         product_id = int(request.POST.get('product_id'))
         product_qty = int(request.POST.get('product_qty'))
 
-        product = get_object_or_404(Products, id=product_id)       
+        product = get_object_or_404(Products, id=product_id)
+
+        cart.add(product=product, product_qty=product_qty)       
 
 def cart_delete(request):
     pass
